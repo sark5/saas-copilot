@@ -1,0 +1,14 @@
+[
+  {
+    "question": "How do I reset my password?",
+    "expected_doc": "faq-1"
+  },
+  {
+    "question": "Where can I see my billing?",
+    "expected_doc": "billing-2"
+  },
+  {
+    "question": "Who is the CEO?",
+    "expected_doc": null
+  }
+]

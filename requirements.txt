@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+passlib[bcrypt]
+python-jose
+python-dotenv
+sentence-transformers
+faiss-cpu
+numpy
+rank-bm25
+pydantic[email]
+transformers
+torch
+email-validator
+accelerate
